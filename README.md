@@ -1,5 +1,5 @@
 ![Dark Coding 🌙💻](https://github.com/user-attachments/assets/ece3f900-2282-40c1-86a3-a5f1eb3c4e6b) 
-### Estudiante 1DAW → Futuro Full Stack Developer 
+### Estudiante DAW → Futuro Full Stack Developer 
 
 
 ---
@@ -84,7 +84,7 @@ namespace ErikDev
 
 ---
 
-## 🎯 2025 Goals 
+## 🎯 Goals 
 
 - [x]  Learn the fundamentals of coding
 - [x]  Learn abouth Design Patterns
